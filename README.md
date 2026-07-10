@@ -1,4 +1,4 @@
-# Events-and-Communication-AI
+# Events AI
 # StudyTrust Events Management System
 
 A comprehensive event management system designed for bursary programs and educational events. The platform enables event organizers and attendees to manage events, registrations, communication, travel, and analytics through a modern, responsive web application.
